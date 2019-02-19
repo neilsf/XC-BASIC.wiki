@@ -1,5 +1,6 @@
 Welcome to the XC-BASIC wiki!
 
-Index:
+### Index
 
 * [Installation and usage](Installation-and-usage)
+* [Language reference](Language-Reference)
