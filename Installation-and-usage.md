@@ -15,7 +15,19 @@ There are pre-built binaries in the `dist/` directory of this repo (currently fo
 
 ## Usage
 
-Command line usage is:
+Since version 1.0, the DASM executable is included in the project and XC-BASIC sources can be compiled to machine code using a single command.
+
+Usage in Windows:
+
+	xcb.bat source.bas target.prg
+	
+Usage in Linux:
+
+	./xcb source.bas target.prg
+	
+That's all you have to use in most of the cases. However, you can still use the binaries in the `bin/` directory to see and debug the intermediate assembly listing.
+
+The command line usage of the binarry is:
 
 	xcbasic64 source.bas > target.asm
 	
@@ -28,4 +40,3 @@ The target then can be compiled using DASM:
 Or using a singe lline command:
 
 	xcbasic64 source.bas > target.asm && dasm target.asm
-	
